@@ -1,5 +1,7 @@
 ## Quick Steps to Create Replica Set
 
+In order to use change notification via oplog, there must be a replica set configured.  The follow step will create a replica set for MongoDB
+
 ### Configuration
 
 Configure via config file
